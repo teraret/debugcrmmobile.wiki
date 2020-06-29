@@ -1,0 +1,1 @@
+https://medium.com/dooboolab/types-of-navigation-in-react-navigation-v2-bce6d24d94ec
